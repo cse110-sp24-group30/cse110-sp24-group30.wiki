@@ -1,9 +1,11 @@
 # Data Storage Documentation
+
+## Purpose of using `localStorage`
 We use the browser's localStorage for storing information for all our widgets. It supports the design pattern of local first. 
 Using localStorage for has the following advantages:
 - localStorage allows data to persist even after the browser is closed or the page is refreshed. This ensures that users can come back to the application later and still find their tasks intact, providing a seamless user experience.
 
-- localStorage fits well with the "local first" pattern by storing data locally on the user's device. Moreover, since the localStorage data is stored locally on the user's device, it doesn't require sending data over the internet to a remote server
+- localStorage fits well with the 'local first' pattern by storing data locally on the user's device. Moreover, since the localStorage data is stored locally on the user's device, it doesn't require sending data over the internet to a remote server
 
 - Accessing data from localStorage is typically faster than making requests to a remote server which leads to improved performance and responsiveness.
 
@@ -19,8 +21,13 @@ We use this array for the dashboard page's mood widget. It helps us keep track o
 We use this array for the Journal page to store the information for each journal entry created where every entry in the array would store the id, title, date and content of the journal entry. 
 
 - `not-started`\
-Used 
+Used this for the Todo page to store details for the tasks in the Not Started column where each entry in the array stores the id, title, due date and label of each task in that column. 
 
-- `in-progress`
-- `done`
-- `events`
+- `in-progress`\
+Similar to `not-started` but stores the details of tasks under In Progress column of Todo page.
+
+- `done`\
+Similar to `not-started` but stores the details of tasks under Done column of Todo page.
+
+- `events`\
+Used for Calendar page to store the details of each event created where each entry in the array stores the id, category, title, date, time and description for each event. 
