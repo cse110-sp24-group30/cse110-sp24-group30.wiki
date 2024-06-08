@@ -31,3 +31,7 @@ Used to store task data locally within the user's browser, allowing tasks to per
 The to-do page seamlessly integrates with other widgets, fostering a smooth user experience facilitated by the navigation bar located in the header of the page. This navigation bar allows users to transition effortlessly between different sections of the application, ensuring intuitive navigation.
 
 Moreover, the to-do functionality synchronizes with the calendar widget in real-time. Whenever a new task is created in either the 'Not Started' or 'In Progress' columns, corresponding updates are immediately reflected in the calendar. This synchronization is achieved by executing functions that access the 'events' array from the browser's localStorage. These functions enable the to-do application to make timely modifications to the 'events' array whenever a task is created, edited, or deleted. As a result, the calendar widget remains synchronous with the tasks listed in the to-do list, providing users with an up-to-date overview of their schedule.
+
+## Issues and PRs corresponding to the To-Do page
+- [Issues](https://github.com/cse110-sp24-group30/cse110-sp24-group30/issues?q=is%3Aissue+is%3Aclosed+label%3A%22to+do+list%22)
+- [PRs](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pulls?q=is%3Apr+is%3Aclosed+label%3A%22to+do+list%22)
