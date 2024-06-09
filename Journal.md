@@ -25,6 +25,13 @@ The Journal supports the following functions:
 * **Searching for a Journal**
   > Users can search for specific journal(s) based on the title of the journal(s) through a search bar.
 
+## How to use the Journal?
+1. Press the "Add Journal" button
+2. Press the "Edit" button or double-click on the Journal Widget
+3. On the left box, proceed to type in anything in *markdown* syntax
+4. Once editing a journal is completed, press the "Save" button to save the journal
+5. *(Optionally)* Link the journal to the calendar module for that particular date
+
 ## Code Structure
 The structure of the journal is split into 3 core parts: the journal app, the "modal" or the journal content, and localStorage.
 
