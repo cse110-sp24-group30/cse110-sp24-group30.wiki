@@ -24,8 +24,20 @@ The Journal supports the following functions:
 
 * **Searching for a Journal**
   > Users can search for specific journal(s) based on the title of the journal(s) through a search bar.
-## Code Structure
 
+## Code Structure
+The structure of the journal is split into 3 core parts: the journal app, the "modal" or the journal content, and localStorage.
+
+### Journal App
+The journal app is the container that holds the journal widgets displayed onto the page. It includes the "Add Journal" button and then beyond that, journal widgets are dynamically created and displayed. The journal widgets are dynamically created depending if there exists journals in localStorage. If there are existing journals in localStorage, then journals are fetched from localStorage to be displayed onto the page. Additionally, if the "Add Journal" button is pressed, a blank template of a journal widget is created with a random title.
+
+### Journal Content
+The contents of journal(s) is stored in a container called the "modal". Each journal has its own content value, specifically a markdown input and a html output. Whenever the user selects a particular journal, all other journal contents are hidden. Additionally, there is an overlay that occurs to partially darken the surrounding page of the pop-up. Likewise, localStorage stores the journal's content (specifically the markdown input).
+
+Focusing on the markdown-to-html, a CDN called [Marked](https://github.com/markedjs/marked) is used to convert markdown syntax to formatted HTML for the user to visibly see.
+
+### localStorage
+The localStorage is the main method to store the journals' data. For journals, localStorage is used in a way to store an array of objects. In this case, localStorage stores a key called `journal-list` and its value is an array of objects (which each object is a journal). Within a journal object, it stores the `title` of the journal, the unique `id`, the creation `date`, and the markdown `content`. By doing so, it is possible to create a journal widget and the corresponding content of a journal to be displayed on page dynamically.
 
 ## ADRs
 - [Decision on page content](https://github.com/cse110-sp24-group30/cse110-sp24-group30/blob/main/specs/adrs/051424-JournalPage.md)
