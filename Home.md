@@ -7,7 +7,7 @@
 ┃┃━┫╰━┫┃┃┃╰╯┃┃╰━╯┃╰━╯┃\
 ╰━━┻━━┻╯╰┻━━╯╰━━━┻━━━╯
 
-# Table of Content
+# Table of Content - Documentation
 | Folder | Link | Description |
 |----------|----------|----------|
 | Journal   | [link](https://github.com/cse110-sp24-group30/cse110-sp24-group30/wiki/Journal)  | This folder contains all documentation related to journals   |
@@ -18,7 +18,7 @@
 | Admin    | [link](https://github.com/cse110-sp24-group30/cse110-sp24-group30/wiki/Admin)   | This folder will contain everything related to admin   |
 
 # Meet the Team
-# Team Members
+## Team Members
 
 | Photo       | Name         | Photo       | Name         |
 |-------------|--------------|-------------|--------------|
