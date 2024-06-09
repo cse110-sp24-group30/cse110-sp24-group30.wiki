@@ -49,7 +49,7 @@ Two CDNs were used for the journal page. These were used to make the journal pag
 1. [Marked](https://github.com/markedjs/marked)
   > This is used to convert Markdown syntax into Formatted HTML
 2. [SweetAlert2](https://sweetalert2.github.io/)
-  > This is used for the buttons to have feedback for the user (i.e. deleting a journal, saving a journal, linking to calendar)
+  > This is used for the buttons to have feedback for the user (i.e. deleting a journal, saving a journal)
 
 ## ADRs
 - [Decision on page content](https://github.com/cse110-sp24-group30/cse110-sp24-group30/blob/main/specs/adrs/051424-JournalPage.md)
