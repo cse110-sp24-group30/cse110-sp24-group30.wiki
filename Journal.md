@@ -14,9 +14,9 @@ The Journal supports the following functions:
   > Users can delete a journal by pressing the "Delete" button on the journal widget.
 
 * **Editing a Journal**
-  > Users can edit a journal by pressing the "Edit" button on the journal widget or optionally, double-click the journal widget itself. 
+  > Users can edit a journal by pressing the "Edit" button on the journal widget.
 
-  > When users press the button or double-click the journal widget, they will go into a "edit mode", where a pop-up appears on the page that covers most of the page. The pop-up is split into two boxes: on the left is where the user types in whatever they want in markdown and on the right is where the user will see a preview of what they had entered on the left box in markdown syntax.
+  > When users press the button on the journal widget, they will go into a "edit mode", where a pop-up appears on the page that covers most of the page. The pop-up is split into two boxes: on the left is where the user types in whatever they want in markdown and on the right is where the user will see a preview of what they had entered on the left box in markdown syntax.
 
   > There is also a "Save", "Link to Calendar", and "Cancel" button within the pop-up for the user to save their content, link the following journal to the corresponding calendar date, and to cancel changes to the journal.
 
@@ -27,7 +27,7 @@ The Journal supports the following functions:
 
 ## How to use the Journal?
 1. Press the "Add Journal" button
-2. Press the "Edit" button or double-click on the Journal Widget
+2. Press the "Edit" button on the Journal Widget
 3. On the left box, proceed to type in anything in *markdown* syntax
 4. Once editing a journal is completed, press the "Save" button to save the journal
 5. *(Optionally)* Link the journal to the calendar module for that particular date
