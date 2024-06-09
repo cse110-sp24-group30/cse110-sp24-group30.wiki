@@ -46,5 +46,13 @@ Focusing on the markdown-to-html, a CDN called [Marked](https://github.com/marke
 ### localStorage
 The localStorage is the main method to store the journals' data. For journals, localStorage is used in a way to store an array of objects. In this case, localStorage stores a key called `journal-list` and its value is an array of objects (which each object is a journal). Within a journal object, it stores the `title` of the journal, the unique `id`, the creation `date`, and the markdown `content`. By doing so, it is possible to create a journal widget and the corresponding content of a journal to be displayed on page dynamically.
 
+##
+Two CDNs were used for the journal page. These were used to make the journal page's functionality more polished.
+
+1. [Marked](https://github.com/markedjs/marked)
+  > This is used to convert Markdown syntax into Formatted HTML
+2. [SweetAlert2](https://sweetalert2.github.io/)
+  > This is used for the buttons to have feedback for the user (i.e. deleting a journal, saving a journal, linking to calendar)
+
 ## ADRs
 - [Decision on page content](https://github.com/cse110-sp24-group30/cse110-sp24-group30/blob/main/specs/adrs/051424-JournalPage.md)
