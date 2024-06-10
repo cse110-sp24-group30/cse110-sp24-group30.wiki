@@ -13,7 +13,7 @@ The program allows the user to add events for any day using three different view
 The calendar has various functionalities:
 
 - **Adding events with pressing days** \
-When in month or week view (`renderMonthView' and `renderWeekView` are the corresponding functions), the user can add an event for any desired day by simply clicking on it. Once clicked on the desired day, a pop up will appear on the screen with the details about the event that the user can change. Then there are two buttons in the bottom of the pop up, a submit and a cancel button. The submit button ('saveEvent` and `editEvent` are corresponding functions) will send the event to the localStorage and populate the calendar and the cancel button will close the pop up.
+When in month or week view (`renderMonthView` and `renderWeekView` are the corresponding functions), the user can add an event for any desired day by simply clicking on it. Once clicked on the desired day, a pop up will appear on the screen with the details about the event that the user can change. Then there are two buttons in the bottom of the pop up, a submit and a cancel button. The submit button ('saveEvent` and `editEvent` are corresponding functions) will send the event to the localStorage and populate the calendar and the cancel button will close the pop up.
 
 - **Editing pre existing events** \
 Users can edit the events that populate on the left side of the screen by pressing the edit button. Once the edit button is pressed (there is an event listener for the edit button), the same pop up shows on the screen with the pre loaded details about the event, allowing the user to change it to their desired information.
