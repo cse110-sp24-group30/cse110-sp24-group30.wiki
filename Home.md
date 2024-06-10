@@ -7,6 +7,8 @@
 ┃┃━┫╰━┫┃┃┃╰╯┃┃╰━╯┃╰━╯┃\
 ╰━━┻━━┻╯╰┻━━╯╰━━━┻━━━╯
 
+
+[Our page](https://cse110-sp24-group30.github.io/cse110-sp24-group30/source/index.html)
 # Table of Content - Documentation
 | Folder | Link | Description |
 |----------|----------|----------|
