@@ -35,3 +35,10 @@ Moreover, the to-do functionality synchronizes with the calendar widget in real-
 ## Issues and PRs corresponding to the To-Do page
 - [Issues](https://github.com/cse110-sp24-group30/cse110-sp24-group30/issues?q=is%3Aissue+is%3Aclosed+label%3A%22to+do+list%22)
 - [PRs](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pulls?q=is%3Apr+is%3Aclosed+label%3A%22to+do+list%22)
+
+## Potential Improvements
+Even though we tried to cover a lot of aspects during the course of the project, here are some potential improvements we could have gotten to if we had more time:
+- Having a fall back for drag and drop functionality in case of mobile ui.
+- Have more exhaustive tests including unit and integration tests for checking each and every functionality of the page.
+- Keep the todo page more in sync with the changes on the calendar page such that any editing of task on calendar, reflects on todo as well.
+- Have the option to change the language of the text and increasing accessibility by supporting navigation through only keyboard keys like tab.
