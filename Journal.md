@@ -11,7 +11,7 @@ The Journal supports the following functions:
   > When they press the button, a new journal "widget" is displayed onto the page with a randomly-selected predefined title.
 
 * **Deleting a Journal**
-  > Users can delete a journal by pressing the "Delete" button on the journal widget.
+  > Users can delete a journal by pressing the "Delete" button on the journal widget. When the delete button is pressed, a pop-up will appear asking for confirmation to delete the journal.
 
 * **Editing a Journal**
   > Users can edit a journal by pressing the "Edit" button on the journal widget.
@@ -23,7 +23,7 @@ The Journal supports the following functions:
   > There is also a journal creation date on the top-right of the pop-up.
 
 * **Searching for a Journal**
-  > Users can search for specific journal(s) based on the title of the journal(s) through a search bar.
+  > Users can search for specific journal(s) based on the title of the journal(s) through a search bar. The journals get filtered based on the title.
 
 ## How to use the Journal?
 1. Press the "Add Journal" button
