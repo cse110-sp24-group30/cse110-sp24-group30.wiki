@@ -21,6 +21,10 @@ Enhances navigation by having a navigation bar to all other pages and display a 
 - **Session Management**\
 Handles user logout by clearing session and local storage data.
 
+## Additional Tools
+- **localStorage**
+We used the `moods` array to keep track of the recorded mood for the specific date (stored in the format YYYY-MM-DD). 
+
 ## Issues and PRs related to the dashboard page
 - [Issues](https://github.com/cse110-sp24-group30/cse110-sp24-group30/issues?q=is%3Aissue+is%3Aclosed+label%3Adashboard)
 - [PRs](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pulls?q=is%3Apr+label%3Adashboard+is%3Aclosed)
