@@ -24,6 +24,10 @@ Users can click on the day view (`renderDayView` is the corresponding function) 
 - **Update Todo page if task deleted**\
 Users can delete a task on Todo page from Calendar page using the `removeTask` function which ensures that if a task exists on the Todo page it will get deleted if it is deleted from the Calendar page.
 
+## Additional Tools
+- **localStorage**\
+We use the `events` array to store the various events we want to display on the calendar page where we store details about id, title, time, date, description and category. 
+
 ## Relevant PRs and Issues
 - [Issues](https://github.com/cse110-sp24-group30/cse110-sp24-group30/issues?q=is%3Aissue+is%3Aclosed+label%3Acalendar)
 - [PRs](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pulls?q=is%3Apr+is%3Aclosed+label%3Acalendar)
