@@ -9,6 +9,13 @@
 
 
 [Our page](https://cse110-sp24-group30.github.io/cse110-sp24-group30/source/index.html)
+
+Quick Demo Video
+
+https://github.com/cse110-sp24-group30/cse110-sp24-group30/assets/125161884/cbf6ec28-f65c-41fc-b9e7-766dd2f98995
+
+
+
 # Table of Content - Documentation
 | Folder | Link | Description |
 |----------|----------|----------|
