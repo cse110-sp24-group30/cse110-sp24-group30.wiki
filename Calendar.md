@@ -21,4 +21,12 @@ Users can edit the events that populate on the left side of the screen by pressi
 - **Hour by hour view** \
 Users can click on the day view (`renderDayView` is the corresponding function) to see an hour by hour view of the current day's events. When the day button is clicked, the function is called and the divs for each of the tasks on that day are populated into the day view. Each div is placed into its corresponding hour and when there are multiple events in the same hour, the space is divided by the number of events and split into equal parts
 
- 
+- **Update Todo page if task deleted**\
+Users can delete a task on Todo page from Calendar page using the `removeTask` function which ensures that if a task exists on the Todo page it will get deleted if it is deleted from the Calendar page.
+
+## Relevant PRs and Issues
+- [Issues](https://github.com/cse110-sp24-group30/cse110-sp24-group30/issues?q=is%3Aissue+is%3Aclosed+label%3Acalendar)
+- [PRs](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pulls?q=is%3Apr+is%3Aclosed+label%3Acalendar)
+
+## Potential Improvements
+- To increase the sync between todo and calendar, we can have edit functionality synced as well such that if a user edits a task on calendar page, it updates on the todo page as well. 
