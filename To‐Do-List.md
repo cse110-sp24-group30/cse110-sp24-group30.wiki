@@ -25,7 +25,7 @@ Tasks added to the "Not Started" or "In Progress" columns are synced with a cale
 Leveraged to implement the drag-and-drop functionality for moving tasks between columns. We referred to the API's [documentation](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API).
 
 - **localStorage** \
-Used to store task data locally within the user's browser, allowing tasks to persist across sessions. It also supports the design pattern of local first. 
+Used to store task data locally within the user's browser, allowing tasks to persist across sessions. It also supports the design pattern of local first. We use the `not-started`, `in-progress` and `done` for keeping track of the tasks in the 3 columns which include information about id, title, due date, and label. We also call the `events` array so that calendar page is in sync with todo page.
 
 ## Linking with Other Files
 The to-do page seamlessly integrates with other widgets, fostering a smooth user experience facilitated by the navigation bar located in the header of the page. This navigation bar allows users to transition effortlessly between different sections of the application, ensuring intuitive navigation.
