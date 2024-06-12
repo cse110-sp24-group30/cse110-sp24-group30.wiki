@@ -31,3 +31,7 @@ Similar to `not-started` but stores the details of tasks under Done column of To
 
 - `events`\
 Used for Calendar page to store the details of each event created where each entry in the array stores the id, category, title, date, time and description for each event. 
+
+## ADRs related to data storage
+First we decided to use [SQLite](https://github.com/cse110-sp24-group30/cse110-sp24-group30/blob/main/specs/adrs/051024-Database-Choice.md) but shifted to [local Storage](https://github.com/cse110-sp24-group30/cse110-sp24-group30/pull/124) of browser as everyone was more familiar with it and it served the purpose for the project needs without requiring any additional setup. 
+(Note: The ADR for data storage change to localStorage doesn't exist on the main branch as it got overwritten by another push. But we have linked the PR which recorded it.)
