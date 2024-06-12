@@ -22,7 +22,7 @@ Enhances navigation by having a navigation bar to all other pages and display a 
 Handles user logout by clearing session and local storage data.
 
 ## Additional Tools
-- **localStorage**
+- **localStorage**\
 We used the `moods` array to keep track of the recorded mood for the specific date (stored in the format YYYY-MM-DD). 
 
 ## Issues and PRs related to the dashboard page
